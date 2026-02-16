@@ -1,0 +1,7 @@
+{
+  "name": "Chaos Flow",
+  "description": "An interactive Clifford Attractor visualizer. Touch and drag to morph the chaotic equations in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
